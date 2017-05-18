@@ -20,7 +20,7 @@ Water is essential to life. Water should be accessible to anyone 1 but there is 
 We have decided to start working on a project that will give us; but more important, regular people, more transparency, insight and knowledge about water.
 For this we are re-hashing the original "Trinkwasser" project that originates from Code For Germany (City of Heilbron and City of Mannheim) and has been adapted in a concept by Code For Ireland/ Europe named "Transparent Water"
 
-What we want to build
+## What we want to build
 1.	A generic, scalable geo-aware (data)model with an API to hold all information about: 
 o	Water nutrient and chemical contents
 o	Quality
@@ -37,7 +37,7 @@ Our infrastructure
 •	Reuse of the client that has been created for "Trinkwasser" and "What's in my water" this client is written in html/css/javascript with jquery/d3.js
 •	We use grunt to compile the client and have a variety of importers for different sources that needs to be enhanced
 
-What we need
+## What we need
 •	mongoose/mongodb skills
 •	translators (We are using transifex and translate static html while compiling the client)
 •	Frontend/UX people
@@ -46,6 +46,6 @@ What we need
 •	General thinkers/developers that want to make sure a common user gets the right experience
 •	People that want to learn
 
-## Convinced?
+## ## Convinced?
 
 Join the development!
