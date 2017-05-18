@@ -15,8 +15,8 @@ Because maybe bottled water is not the answer:
 [![The Story of Bottled Water](https://img.youtube.com/vi/Se12y9hSOM0/0.jpg)](https://www.youtube.com/watch?v=Se12y9hSOM0)
 
 
-Intro
-Water, is essential to life. Water should be accessible to anyone 1 but there is a lot unclear about water. And it is getting harder for the general public to be informed about water. In some countries in Europe, tap water quality is an issue. In some countries, tap water is fine, but big companies tell you that bottled water is better 2.
+# **Intro**
+Water is essential to life. Water should be accessible to anyone 1 but there is a lot unclear about water. And it is getting harder for the general public to be informed about water. In some countries in Europe, tap water quality is an issue. In some countries, tap water is fine, but big companies tell you that bottled water is better 2.
 We have decided to start working on a project that will give us; but more important, regular people, more transparency, insight and knowledge about water.
 For this we are re-hashing the original "Trinkwasser" project that originates from Code For Germany (City of Heilbron and City of Mannheim) and has been adapted in a concept by Code For Ireland/ Europe named "Transparent Water"
 
