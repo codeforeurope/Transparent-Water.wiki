@@ -19,10 +19,7 @@ A given standard for the maximum allowed quantity of observations of a certain t
 
 # Location 
 
-_not implemented yet_
-
-A location where measurements regarding water quality have been performed.
-
+A location relevant to the system. Can be a Tap, Pump, Facility or Measurement location. Has information about access (public, restricted, commercial)
 
 # Observation
 
@@ -35,10 +32,6 @@ A bottled water product. Observations on a product are what people can read from
 # Report
 
 An (official) report regarding water quality in a certain zone or on a location.
-
-# Tap
-
-A location that is publicly accessible and allows people to get drinking water from.
 
 # Uom
 
