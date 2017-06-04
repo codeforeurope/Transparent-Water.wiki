@@ -8,7 +8,7 @@ On this page we will gather interesting resources.
 * [WISE - Groundwater](https://data.europa.eu/euodp/en/data/dataset/data_wise-groundwater)
 * [Waterbase](http://www.eea.europa.eu/data-and-maps/data/waterbase-water-quantity-9)
 ### Germany
-
+* Drinkingwater quality [report](https://www.offenesdatenportal.de/dataset/27f0606c-ac3d-4636-b2dc-f8bd302cd86c/resource/9fe31961-76e0-423a-8b54-965e8d262289/download/trinkwasser.csv) as .csv for Moers Wasserwerk Wittfeldstraße.
 ### Ireland
 
 ### Netherlands
