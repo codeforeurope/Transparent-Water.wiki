@@ -20,5 +20,9 @@ On this page we will gather interesting resources.
 
 ### Belgium
 
+### United Kingdom
+
+* [Water company boundaries](http://neighbourhoods.esd.org.uk/#?areaType=WATER&overlayType=WATER&tab=Map) need to fetch the WFS and get the data.
+
 ## International
 * [Join The Pipe](http://join-the-pipe.org) they have a javascript file with [markers](http://join-the-pipe.org/uploads/markers.js) for Outlets, Restaurants, Tap stations and pumps across the world.
