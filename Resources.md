@@ -4,6 +4,10 @@ On this page we will gather interesting resources.
 * [Pubchem](https://pubchem.ncbi.nlm.nih.gov/) a search engine for chemicals, compounds and substances (Used to get CAS standard codes)
 * A lot about bottled Water on [OpenFoodFacts](https://world.openfoodfacts.org/category/waters)
 
+## North-America
+* [California Water Service](https://www.calwater.com/waterquality/water-quality-reports/)
+* [Conneticut Water](https://www.ctwater.com/water-quality/water-quality-report)
+
 ## Europe
 * [WISE - Groundwater](https://data.europa.eu/euodp/en/data/dataset/data_wise-groundwater)
 * [Waterbase](http://www.eea.europa.eu/data-and-maps/data/waterbase-water-quantity-9)
